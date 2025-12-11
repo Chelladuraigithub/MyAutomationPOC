@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Master_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Master Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Master_Suite" class="navigator-link ">
+                    <span>C:\Selenium Training\SeleniumWebDriver\AssurifiedAutomationPOC\master.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Master_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Master_Suite" class="navigator-link ">
+                    <span>5 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Master_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Master_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Master_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Master_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">5 methods,   5 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Master_Suite" class="hide-methods passed suite-Master_Suite"> (hide)</a> <!-- hide-methods passed suite-Master_Suite -->
+                      <a href="#" panel-name="suite-Master_Suite" class="show-methods passed suite-Master_Suite"> (show)</a> <!-- show-methods passed suite-Master_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Master_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Master_Suite" title="testCases.TC004_TDRClaimEndToEndProcess" class="method navigator-link" hash-for-method="ClaimCreationAndApprovalFlow(Gwalior Port, 20013, Unit-013, Create, Approve)">ClaimCreationAndApprovalFlow(Gwalior Port, 20013, Unit-013, Create, Approve)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Master_Suite" title="testCases.TC002_TDRCustomerEndToEndProcess" class="method navigator-link" hash-for-method="CustomerCreationAndApprovalFlow(TDR 3951, Tenant Default Risk, 5, 5, 2, Gwalior Port, 1390, 1390, Create, Approve, Approve)">CustomerCreationAndApprovalFlow(TDR 3951, Tenant Default Risk, 5, 5, 2, Gwalior Port, 1390, 1390, Create, Approve, Approve)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Master_Suite" title="testCases.TC003_TDREnrollmentEndToEndProcess" class="method navigator-link" hash-for-method="EnrollmentCreationAndApprovalFlow(Gwalior Port,  Tenant Default Risk, Gwalior Port Tenant, Unit-013, Unit-013, 50000, 20013, 10000, 10...)">EnrollmentCreationAndApprovalFlow(Gwalior Port,  Tenant Default Risk, Gwalior Port Tenant, Unit-013, Unit-013, 50000, 20013, 10000, 10...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Master_Suite" title="testCases.TC005_TDRInvoiceEndToEndProcess" class="method navigator-link" hash-for-method="InvoiceCreationAndApprovalFlow(Tenant Default Risk, Gwalior Port, Tenant Default Risk, 3590, 12-2025, Create, Approve)">InvoiceCreationAndApprovalFlow(Tenant Default Risk, Gwalior Port, Tenant Default Risk, 3590, 12-2025, Create, Approve)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Master_Suite" title="testCases.TC001_TDRProductEndToEndProcess" class="method navigator-link" hash-for-method="productCreationAndApprovalFlow(Tenant Default Risk, TDR 3951, 1, Claim Submission Instruction, SN1, Create, Approve)">productCreationAndApprovalFlow(Tenant Default Risk, TDR 3951, 1, Claim Submission Instruction, SN1, Create, Approve)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Master_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Master_Suite" class="panel Master_Suite">
+          <div class="suite-Master_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC001_TDRProductEndToEndProcess</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="productCreationAndApprovalFlow(Tenant Default Risk, TDR 3951, 1, Claim Submission Instruction, SN1, Create, Approve)">
+                  </a> <!-- productCreationAndApprovalFlow(Tenant Default Risk, TDR 3951, 1, Claim Submission Instruction, SN1, Create, Approve) -->
+                  <span class="method-name">productCreationAndApprovalFlow</span>
+                  <span class="parameters">(Tenant Default Risk,TDR 3951,1,Claim Submission Instruction,SN1,Create,Approve)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Master_Suite-class-passed -->
+          <div class="suite-Master_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC004_TDRClaimEndToEndProcess</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ClaimCreationAndApprovalFlow(Gwalior Port, 20013, Unit-013, Create, Approve)">
+                  </a> <!-- ClaimCreationAndApprovalFlow(Gwalior Port, 20013, Unit-013, Create, Approve) -->
+                  <span class="method-name">ClaimCreationAndApprovalFlow</span>
+                  <span class="parameters">(Gwalior Port,20013,Unit-013,Create,Approve)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Master_Suite-class-passed -->
+          <div class="suite-Master_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC003_TDREnrollmentEndToEndProcess</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EnrollmentCreationAndApprovalFlow(Gwalior Port,  Tenant Default Risk, Gwalior Port Tenant, Unit-013, Unit-013, 50000, 20013, 10000, 10...)">
+                  </a> <!-- EnrollmentCreationAndApprovalFlow(Gwalior Port,  Tenant Default Risk, Gwalior Port Tenant, Unit-013, Unit-013, 50000, 20013, 10000, 10...) -->
+                  <span class="method-name">EnrollmentCreationAndApprovalFlow</span>
+                  <span class="parameters">(Gwalior Port, Tenant Default Risk,Gwalior Port Tenant,Unit-013,Unit-013,50000,20013,10000,10000,10000,10000,10000,Approve)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Master_Suite-class-passed -->
+          <div class="suite-Master_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC005_TDRInvoiceEndToEndProcess</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="InvoiceCreationAndApprovalFlow(Tenant Default Risk, Gwalior Port, Tenant Default Risk, 3590, 12-2025, Create, Approve)">
+                  </a> <!-- InvoiceCreationAndApprovalFlow(Tenant Default Risk, Gwalior Port, Tenant Default Risk, 3590, 12-2025, Create, Approve) -->
+                  <span class="method-name">InvoiceCreationAndApprovalFlow</span>
+                  <span class="parameters">(Tenant Default Risk,Gwalior Port,Tenant Default Risk,3590,12-2025,Create,Approve)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Master_Suite-class-passed -->
+          <div class="suite-Master_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC002_TDRCustomerEndToEndProcess</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="CustomerCreationAndApprovalFlow(TDR 3951, Tenant Default Risk, 5, 5, 2, Gwalior Port, 1390, 1390, Create, Approve, Approve)">
+                  </a> <!-- CustomerCreationAndApprovalFlow(TDR 3951, Tenant Default Risk, 5, 5, 2, Gwalior Port, 1390, 1390, Create, Approve, Approve) -->
+                  <span class="method-name">CustomerCreationAndApprovalFlow</span>
+                  <span class="parameters">(TDR 3951,Tenant Default Risk,5,5,2,Gwalior Port,1390,1390,Create,Approve,Approve)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Master_Suite-class-passed -->
+        </div> <!-- panel Master_Suite -->
+        <div panel-name="test-xml-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Selenium Training\SeleniumWebDriver\AssurifiedAutomationPOC\master.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Master Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utilities.ExtentReportManager&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testCases.TC001_TDRProductEndToEndProcess&quot;/&gt;
+      &lt;class name=&quot;testCases.TC002_TDRCustomerEndToEndProcess&quot;/&gt;
+      &lt;class name=&quot;testCases.TC003_TDREnrollmentEndToEndProcess&quot;/&gt;
+      &lt;class name=&quot;testCases.TC004_TDRClaimEndToEndProcess&quot;/&gt;
+      &lt;class name=&quot;testCases.TC005_TDRInvoiceEndToEndProcess&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Master Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Master Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (5 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Master Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">ClaimFlow</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ClaimCreationAndApprovalFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">CustomerFlow</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">CustomerCreationAndApprovalFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">EnrollmentFlow</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">EnrollmentCreationAndApprovalFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">InvoiceFlow</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">InvoiceCreationAndApprovalFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">ProductFlow</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">productCreationAndApprovalFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Master Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Master_Suite');
+function tableData_Master_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(5);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'CustomerCreationAndApprovalFlow')
+data.setCell(0, 2, 'testCases.TC002_TDRCustomerEndToEndProcess')
+data.setCell(0, 3, 294064);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'EnrollmentCreationAndApprovalFlow')
+data.setCell(1, 2, 'testCases.TC003_TDREnrollmentEndToEndProcess')
+data.setCell(1, 3, 232971);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'InvoiceCreationAndApprovalFlow')
+data.setCell(2, 2, 'testCases.TC005_TDRInvoiceEndToEndProcess')
+data.setCell(2, 3, 153954);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'ClaimCreationAndApprovalFlow')
+data.setCell(3, 2, 'testCases.TC004_TDRClaimEndToEndProcess')
+data.setCell(3, 3, 130308);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'productCreationAndApprovalFlow')
+data.setCell(4, 2, 'testCases.TC001_TDRProductEndToEndProcess')
+data.setCell(4, 3, 119460);
+window.suiteTableData['Master_Suite']= { tableData: data, tableDiv: 'times-div-Master_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 15 minutes</span>
+              <div id="times-div-Master_Suite">
+              </div> <!-- times-div-Master_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Master Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Master_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC001_TDRProductEndToEndProcess</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initExcelUtility</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">productCreationAndApprovalFlow(Tenant Default Risk, TDR 3951, 1, Claim Submission Instruction, SN1, Create, Approve)</span>
+                <span class="method-start">2045 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">cleanUp</span>
+                <span class="method-start">121512 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC002_TDRCustomerEndToEndProcess</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initExcelUtility</span>
+                <span class="method-start">121514 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">CustomerCreationAndApprovalFlow(TDR 3951, Tenant Default Risk, 5, 5, 2, Gwalior Port, 1390, 1390, Create, Approve, Approve)</span>
+                <span class="method-start">121758 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">cleanUp</span>
+                <span class="method-start">415824 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC003_TDREnrollmentEndToEndProcess</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initExcelUtility</span>
+                <span class="method-start">415825 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">EnrollmentCreationAndApprovalFlow(Gwalior Port,  Tenant Default Risk, Gwalior Port Tenant, Unit-013, Unit-013, 50000, 20013, 10000, 10...)</span>
+                <span class="method-start">416055 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">cleanUp</span>
+                <span class="method-start">649028 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC004_TDRClaimEndToEndProcess</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initExcelUtility</span>
+                <span class="method-start">649029 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">ClaimCreationAndApprovalFlow(Gwalior Port, 20013, Unit-013, Create, Approve)</span>
+                <span class="method-start">649162 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">cleanUp</span>
+                <span class="method-start">779474 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC005_TDRInvoiceEndToEndProcess</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initExcelUtility</span>
+                <span class="method-start">779478 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">InvoiceCreationAndApprovalFlow(Tenant Default Risk, Gwalior Port, Tenant Default Risk, 3590, 12-2025, Create, Approve)</span>
+                <span class="method-start">780179 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">cleanUp</span>
+                <span class="method-start">934133 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

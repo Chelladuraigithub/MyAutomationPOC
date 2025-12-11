@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-06T10:29:30 IST" name="Master Suite" finished-at="2025-11-06T10:45:05 IST" duration-ms="934388">
+    <groups>
+      <group name="EnrollmentFlow">
+        <method signature="TC003_TDREnrollmentEndToEndProcess.EnrollmentCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_TDREnrollmentEndToEndProcess@489115ef]" name="EnrollmentCreationAndApprovalFlow" class="testCases.TC003_TDREnrollmentEndToEndProcess"/>
+      </group> <!-- EnrollmentFlow -->
+      <group name="CustomerFlow">
+        <method signature="TC002_TDRCustomerEndToEndProcess.CustomerCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_TDRCustomerEndToEndProcess@15de0b3c]" name="CustomerCreationAndApprovalFlow" class="testCases.TC002_TDRCustomerEndToEndProcess"/>
+      </group> <!-- CustomerFlow -->
+      <group name="ProductFlow">
+        <method signature="TC001_TDRProductEndToEndProcess.productCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_TDRProductEndToEndProcess@3b0090a4]" name="productCreationAndApprovalFlow" class="testCases.TC001_TDRProductEndToEndProcess"/>
+      </group> <!-- ProductFlow -->
+      <group name="ClaimFlow">
+        <method signature="TC004_TDRClaimEndToEndProcess.ClaimCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC004_TDRClaimEndToEndProcess@3857f613]" name="ClaimCreationAndApprovalFlow" class="testCases.TC004_TDRClaimEndToEndProcess"/>
+      </group> <!-- ClaimFlow -->
+      <group name="InvoiceFlow">
+        <method signature="TC005_TDRInvoiceEndToEndProcess.InvoiceCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC005_TDRInvoiceEndToEndProcess@198b6731]" name="InvoiceCreationAndApprovalFlow" class="testCases.TC005_TDRInvoiceEndToEndProcess"/>
+      </group> <!-- InvoiceFlow -->
+    </groups>
+    <test started-at="2025-11-06T10:29:30 IST" name="Test" finished-at="2025-11-06T10:45:05 IST" duration-ms="934388">
+      <class name="testCases.TC004_TDRClaimEndToEndProcess">
+        <test-method is-config="true" signature="initExcelUtility()[pri:0, instance:testCases.TC004_TDRClaimEndToEndProcess@3857f613]" started-at="2025-11-06T10:40:20 IST" name="initExcelUtility" finished-at="2025-11-06T10:40:20 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initExcelUtility -->
+        <test-method signature="ClaimCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC004_TDRClaimEndToEndProcess@3857f613]" started-at="2025-11-06T10:40:20 IST" name="ClaimCreationAndApprovalFlow" data-provider="ClaimData" depends-on-groups="EnrollmentFlow" finished-at="2025-11-06T10:42:30 IST" duration-ms="130308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Gwalior Port]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[20013]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Unit-013]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Create]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClaimCreationAndApprovalFlow -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testCases.TC004_TDRClaimEndToEndProcess@3857f613]" started-at="2025-11-06T10:42:30 IST" name="cleanUp" finished-at="2025-11-06T10:42:30 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testCases.TC004_TDRClaimEndToEndProcess -->
+      <class name="testCases.TC005_TDRInvoiceEndToEndProcess">
+        <test-method is-config="true" signature="initExcelUtility()[pri:0, instance:testCases.TC005_TDRInvoiceEndToEndProcess@198b6731]" started-at="2025-11-06T10:42:30 IST" name="initExcelUtility" finished-at="2025-11-06T10:42:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initExcelUtility -->
+        <test-method signature="InvoiceCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC005_TDRInvoiceEndToEndProcess@198b6731]" started-at="2025-11-06T10:42:31 IST" name="InvoiceCreationAndApprovalFlow" data-provider="InvoiceData" depends-on-groups="ClaimFlow" finished-at="2025-11-06T10:45:05 IST" duration-ms="153954" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tenant Default Risk]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Gwalior Port]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Tenant Default Risk]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[3590]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[12-2025]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Create]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvoiceCreationAndApprovalFlow -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testCases.TC005_TDRInvoiceEndToEndProcess@198b6731]" started-at="2025-11-06T10:45:05 IST" name="cleanUp" finished-at="2025-11-06T10:45:05 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testCases.TC005_TDRInvoiceEndToEndProcess -->
+      <class name="testCases.TC001_TDRProductEndToEndProcess">
+        <test-method is-config="true" signature="initExcelUtility()[pri:0, instance:testCases.TC001_TDRProductEndToEndProcess@3b0090a4]" started-at="2025-11-06T10:29:31 IST" name="initExcelUtility" finished-at="2025-11-06T10:29:31 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initExcelUtility -->
+        <test-method signature="productCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_TDRProductEndToEndProcess@3b0090a4]" started-at="2025-11-06T10:29:33 IST" name="productCreationAndApprovalFlow" data-provider="ProductData" finished-at="2025-11-06T10:31:32 IST" duration-ms="119460" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tenant Default Risk]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[TDR 3951]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Claim Submission Instruction]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[SN1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Create]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productCreationAndApprovalFlow -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testCases.TC001_TDRProductEndToEndProcess@3b0090a4]" started-at="2025-11-06T10:31:32 IST" name="cleanUp" finished-at="2025-11-06T10:31:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testCases.TC001_TDRProductEndToEndProcess -->
+      <class name="testCases.TC003_TDREnrollmentEndToEndProcess">
+        <test-method is-config="true" signature="initExcelUtility()[pri:0, instance:testCases.TC003_TDREnrollmentEndToEndProcess@489115ef]" started-at="2025-11-06T10:36:26 IST" name="initExcelUtility" finished-at="2025-11-06T10:36:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initExcelUtility -->
+        <test-method signature="EnrollmentCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_TDREnrollmentEndToEndProcess@489115ef]" started-at="2025-11-06T10:36:27 IST" name="EnrollmentCreationAndApprovalFlow" data-provider="EnrollmentData" depends-on-groups="CustomerFlow" finished-at="2025-11-06T10:40:20 IST" duration-ms="232971" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Gwalior Port]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ Tenant Default Risk]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Gwalior Port Tenant]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Unit-013]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Unit-013]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[50000]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[20013]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[10000]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[10000]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[10000]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[10000]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[10000]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EnrollmentCreationAndApprovalFlow -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testCases.TC003_TDREnrollmentEndToEndProcess@489115ef]" started-at="2025-11-06T10:40:20 IST" name="cleanUp" finished-at="2025-11-06T10:40:20 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testCases.TC003_TDREnrollmentEndToEndProcess -->
+      <class name="testCases.TC002_TDRCustomerEndToEndProcess">
+        <test-method is-config="true" signature="initExcelUtility()[pri:0, instance:testCases.TC002_TDRCustomerEndToEndProcess@15de0b3c]" started-at="2025-11-06T10:31:32 IST" name="initExcelUtility" finished-at="2025-11-06T10:31:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initExcelUtility -->
+        <test-method signature="CustomerCreationAndApprovalFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_TDRCustomerEndToEndProcess@15de0b3c]" started-at="2025-11-06T10:31:32 IST" name="CustomerCreationAndApprovalFlow" data-provider="CustomerData" depends-on-groups="ProductFlow" finished-at="2025-11-06T10:36:26 IST" duration-ms="294064" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TDR 3951]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Tenant Default Risk]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Gwalior Port]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1390]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[1390]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Create]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Approve]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CustomerCreationAndApprovalFlow -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testCases.TC002_TDRCustomerEndToEndProcess@15de0b3c]" started-at="2025-11-06T10:36:26 IST" name="cleanUp" finished-at="2025-11-06T10:36:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testCases.TC002_TDRCustomerEndToEndProcess -->
+    </test> <!-- Test -->
+  </suite> <!-- Master Suite -->
+</testng-results>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Master Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testCases.TC004_TDRClaimEndToEndProcess">
+        <methods>
+          <include name="cleanUp"/>
+          <include name="ClaimCreationAndApprovalFlow" invocation-numbers="0"/>
+          <include name="initExcelUtility"/>
+        </methods>
+      </class> <!-- testCases.TC004_TDRClaimEndToEndProcess -->
+      <class name="testCases.TC005_TDRInvoiceEndToEndProcess">
+        <methods>
+          <include name="cleanUp"/>
+          <include name="initExcelUtility"/>
+          <include name="InvoiceCreationAndApprovalFlow"/>
+        </methods>
+      </class> <!-- testCases.TC005_TDRInvoiceEndToEndProcess -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Master Suite] -->
